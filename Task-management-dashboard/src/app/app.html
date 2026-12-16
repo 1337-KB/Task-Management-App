@@ -1,6 +1,7 @@
-<header style="display: flex; align-items: center; justify-content: space-between;">
-  <h1>Task Management Dashboard</h1>
-  <button type="button" (click)="logout()">Logout</button>
-</header>
-<hr>
-<router-outlet></router-outlet>
+<header style="display: flex; align-items: center; justify-content: space-between; background-color: #f0f0f0; padding: 10px;">
+  <span>Task Management Dashboard</span>
+  <button class="menu-btn" type="button" (click)="toggleSidebar()">☰ Menu</button></header>
+<app-menu></app-menu>
+<div class="content">
+  <router-outlet></router-outlet>
+</div>
